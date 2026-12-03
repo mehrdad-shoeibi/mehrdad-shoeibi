@@ -1,31 +1,32 @@
 <div align="center">
 
+<a href="https://mehrdadshoeibi.me">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mehrdad-shoeibi/mehrdad-shoeibi/main/assets/banner-dark.svg">
-  <img alt="Mehrdad Shoeibi. Reliable Machine Learning for Biomedical Data Science." src="https://raw.githubusercontent.com/mehrdad-shoeibi/mehrdad-shoeibi/main/assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mehrdad-shoeibi/mehrdad-shoeibi/main/assets/header-dark.svg">
+  <img alt="Mehrdad Shoeibi. Reliable machine learning for biomedical data science." src="https://raw.githubusercontent.com/mehrdad-shoeibi/mehrdad-shoeibi/main/assets/header-light.svg" width="100%">
 </picture>
+</a>
 
-<br>
+<br><br>
 
-<a href="https://mehrdadshoeibi.me"><img src="https://readme-typing-svg.demolab.com/?font=Sora&weight=500&size=19&duration=3200&pause=900&color=C39E82&center=true&vCenter=true&width=780&height=42&lines=Reliable+machine+learning+for+biomedical+data+science;Weak+supervision+%C2%B7+Distribution+shift+%C2%B7+Robust+representations;Foundation+models+for+gene+regulation+and+single-cell+data" alt="Reliable machine learning for biomedical data science."></a>
-
-<br>
-
-<a href="https://mehrdadshoeibi.me"><img src="https://img.shields.io/badge/Website-152239?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>&nbsp;
-<a href="https://scholar.google.com/citations?user=1M23aUoAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>&nbsp;
-<a href="https://www.linkedin.com/in/mehrdad-shoeibi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn"></a>&nbsp;
-<a href="https://orcid.org/0009-0006-5470-0397"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>&nbsp;
-<a href="https://www.researchgate.net/profile/Mehrdad-Shoeibi"><img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate"></a>&nbsp;
-<a href="mailto:Mehrdad.Shoeibi@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>&nbsp;
-<a href="https://github.com/mehrdad-shoeibi/mehrdad-shoeibi/raw/main/assets/cv/Mehrdad_Shoeibi_CV.pdf"><img src="https://img.shields.io/badge/CV-C39E82?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV"></a>
+<a href="https://mehrdadshoeibi.me"><img src="https://img.shields.io/badge/Website-0a1210?style=for-the-badge&logo=googlechrome&logoColor=6fe4df" alt="Website"></a>&nbsp;
+<a href="https://scholar.google.com/citations?user=1M23aUoAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-0a1210?style=for-the-badge&logo=googlescholar&logoColor=6fe4df" alt="Google Scholar"></a>&nbsp;
+<a href="https://www.linkedin.com/in/mehrdad-shoeibi/"><img src="https://img.shields.io/badge/LinkedIn-0a1210?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzZmZTRkZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn"></a>&nbsp;
+<a href="https://orcid.org/0009-0006-5470-0397"><img src="https://img.shields.io/badge/ORCID-0a1210?style=for-the-badge&logo=orcid&logoColor=6fe4df" alt="ORCID"></a>&nbsp;
+<a href="https://www.researchgate.net/profile/Mehrdad-Shoeibi"><img src="https://img.shields.io/badge/ResearchGate-0a1210?style=for-the-badge&logo=researchgate&logoColor=6fe4df" alt="ResearchGate"></a>&nbsp;
+<a href="mailto:Mehrdad.Shoeibi@UCF.edu"><img src="https://img.shields.io/badge/Email-0a1210?style=for-the-badge&logo=gmail&logoColor=6fe4df" alt="Email"></a>&nbsp;
+<a href="https://github.com/mehrdad-shoeibi/mehrdad-shoeibi/raw/main/assets/cv/Mehrdad_Shoeibi_CV.pdf"><img src="https://img.shields.io/badge/CV-0a1210?style=for-the-badge&logo=readdotcv&logoColor=6fe4df" alt="CV"></a>
 
 </div>
 
 <br>
 
-<table>
-<tr>
-<td width="56%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mehrdad-shoeibi/mehrdad-shoeibi/main/assets/dashboard-dark.svg">
+  <img alt="Research dashboard. 01 Research map: weak supervision, distribution shift, supervision drift, foundation models, single-cell, perturbation screens, pre-registration and healthcare AI, linked to selected papers. 02 Output: 13 publications (9 journal articles, 3 arXiv preprints, 1 conference abstract), 8 as first author. 03 Evaluation protocol (arXiv:2608.26170): Geneformer, scGPT and UCE clear the shuffle and Gaussian controls and do not reliably beat the expression baseline on RPE1 and K562. 04 Supervision drift (arXiv:2604.05002): in-domain ridge R2 0.356 and Spearman 0.442; temporal transfer XGBoost R2 -0.155 and Spearman 0.056. 05 Peer review: Applied Soft Computing (36 reviews), Knowledge-Based Systems (13 reviews), Scientific Reports, Discover Internet of Things, Computers and Electrical Engineering; ACM SAC 2027 Program Committee (Bioinformatics track); NeurIPS 2026 workshops (TAE, ICBINB-BIO); HICSS. 06 Now: pre-registered evaluation of transcriptomic foundation models, supervision drift in CRISPR-Cas13d screens, ACM SAC 2027 program committee." src="https://raw.githubusercontent.com/mehrdad-shoeibi/mehrdad-shoeibi/main/assets/dashboard-light.svg" width="100%">
+</picture>
+
+<br>
 
 ### 🎯 What I do
 
@@ -50,26 +51,6 @@ class Researcher:
              "Turns out it was the code.")
 ```
 
-</td>
-<td width="44%" valign="top">
-
-### 🔬 Research focus
-
-- 🧪 **Weak supervision** · learning from proxy labels, and when they remain valid
-- 🔀 **Distribution shift** · supervision drift and transfer across cell lines, timepoints and cohorts
-- 🧬 **Foundation models for biology** · evaluating and adapting transcriptomic models for gene regulation
-- 🏥 **Healthcare AI** · reliable prediction and decision support in high-stakes settings
-
-### 🚀 Currently
-
-- 📐 Pre-registered evaluation of transcriptomic foundation models
-- 🧫 Supervision drift in CRISPR-Cas13d screens
-- ✍️ Program Committee, ACM SAC 2027 (Bioinformatics track)
-
-</td>
-</tr>
-</table>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mehrdad-shoeibi/mehrdad-shoeibi/main/assets/divider-dark.svg">
   <img alt="" src="https://raw.githubusercontent.com/mehrdad-shoeibi/mehrdad-shoeibi/main/assets/divider-light.svg" width="100%">
@@ -83,7 +64,7 @@ class Researcher:
 
 **BIOGEN: Evidence-Grounded Multi-Agent Reasoning Framework for Transcriptomic Interpretation in Antimicrobial Resistance**<br>
 Elias Hossain, **Mehrdad Shoeibi**, Ivan Garibay, Niloofar Yousefi · *Frontiers in Bioinformatics*, 2026<br>
-<a href="https://doi.org/10.3389/fbinf.2026.1846404"><img src="https://img.shields.io/badge/DOI-10.3389%2Ffbinf.2026.1846404-152239?style=flat-square" alt="DOI"></a> <a href="https://arxiv.org/abs/2510.16082"><img src="https://img.shields.io/badge/arXiv-2510.16082-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv"></a>
+<a href="https://doi.org/10.3389/fbinf.2026.1846404"><img src="https://img.shields.io/badge/DOI-10.3389%2Ffbinf.2026.1846404-0a1210?style=flat-square" alt="DOI"></a> <a href="https://arxiv.org/abs/2510.16082"><img src="https://img.shields.io/badge/arXiv-2510.16082-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv"></a>
 
 **Pre-Registered External Evaluation Yields a Consistent Partial-Replication Category across Three Transcriptomic Foundation Models**<br>
 **Mehrdad Shoeibi**, Niloofar Yousefi · *arXiv preprint*, 2026<br>
@@ -95,21 +76,9 @@ Elias Hossain, **Mehrdad Shoeibi**, Ivan Garibay, Niloofar Yousefi · *Frontiers
 
 **Utilizing Generative AI for the Production, Classification, and Annotation of Chronic Wound Images: A Systematic Review**<br>
 **Mehrdad Shoeibi**, Bengisu Tulu, Emmanuel O. Agu · *AMCIS 2024 TREOs*, 2024<br>
-<a href="https://aisel.aisnet.org/treos_amcis2024/193/"><img src="https://img.shields.io/badge/AIS%20eLibrary-Paper-152239?style=flat-square" alt="AIS eLibrary"></a>
+<a href="https://aisel.aisnet.org/treos_amcis2024/193/"><img src="https://img.shields.io/badge/AIS%20eLibrary-Paper-0a1210?style=flat-square" alt="AIS eLibrary"></a>
 
 <p align="right"><a href="https://scholar.google.com/citations?user=1M23aUoAAAAJ&hl=en">Full list on Google Scholar →</a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mehrdad-shoeibi/mehrdad-shoeibi/main/assets/divider-dark.svg">
-  <img alt="" src="https://raw.githubusercontent.com/mehrdad-shoeibi/mehrdad-shoeibi/main/assets/divider-light.svg" width="100%">
-</picture>
-
-## Peer review
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mehrdad-shoeibi/mehrdad-shoeibi/main/assets/review-dark.svg">
-  <img alt="Peer review. Conferences: ACM SAC 2027 (Program Committee, Bioinformatics track); NeurIPS 2026 workshops (TAE, ICBINB-BIO); HICSS. Journals: Applied Soft Computing (36 reviews); Knowledge-Based Systems (13 reviews); Scientific Reports; Discover Internet of Things; Computers and Electrical Engineering." src="https://raw.githubusercontent.com/mehrdad-shoeibi/mehrdad-shoeibi/main/assets/review-light.svg" width="100%">
-</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mehrdad-shoeibi/mehrdad-shoeibi/main/assets/divider-dark.svg">
@@ -129,11 +98,11 @@ Elias Hossain, **Mehrdad Shoeibi**, Ivan Garibay, Niloofar Yousefi · *Frontiers
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&perline=3" alt="PyTorch, TensorFlow, scikit-learn"></a>
 
 <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras">
-<img src="https://img.shields.io/badge/XGBoost-152239?style=flat-square" alt="XGBoost">
-<img src="https://img.shields.io/badge/SHAP-152239?style=flat-square" alt="SHAP">
-<img src="https://img.shields.io/badge/Geneformer-152239?style=flat-square" alt="Geneformer">
-<img src="https://img.shields.io/badge/scGPT-152239?style=flat-square" alt="scGPT">
-<img src="https://img.shields.io/badge/UCE-152239?style=flat-square" alt="UCE">
+<img src="https://img.shields.io/badge/XGBoost-0a1210?style=flat-square" alt="XGBoost">
+<img src="https://img.shields.io/badge/SHAP-0a1210?style=flat-square" alt="SHAP">
+<img src="https://img.shields.io/badge/Geneformer-0a1210?style=flat-square" alt="Geneformer">
+<img src="https://img.shields.io/badge/scGPT-0a1210?style=flat-square" alt="scGPT">
+<img src="https://img.shields.io/badge/UCE-0a1210?style=flat-square" alt="UCE">
 
 <h4>📊 Data &amp; Databases</h4>
 
@@ -154,7 +123,7 @@ Elias Hossain, **Mehrdad Shoeibi**, Ivan Garibay, Niloofar Yousefi · *Frontiers
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,linux,azure,vscode,vercel,postman&perline=9" alt="Git, GitHub, GitLab, Docker, Linux, Azure, VS Code, Vercel, Postman"></a>
 
 <img src="https://img.shields.io/badge/Overleaf-47A141?style=flat-square&logo=overleaf&logoColor=white" alt="Overleaf">
-<img src="https://img.shields.io/badge/Minitab-152239?style=flat-square" alt="Minitab">
+<img src="https://img.shields.io/badge/Minitab-0a1210?style=flat-square" alt="Minitab">
 
 </div>
 
@@ -168,8 +137,8 @@ Elias Hossain, **Mehrdad Shoeibi**, Ivan Garibay, Niloofar Yousefi · *Frontiers
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=mehrdad-shoeibi&hide_border=false&background=0A1424&border=223047&stroke=223047&ring=D5B79F&fire=D5B79F&currStreakNum=F5EDE3&sideNums=F5EDE3&currStreakLabel=D5B79F&sideLabels=E0D8CF&dates=9AA3B2&border_radius=8&disable_animations=true">
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=mehrdad-shoeibi&hide_border=false&background=FFFFFF&border=E0D8CF&stroke=E0D8CF&ring=C39E82&fire=C39E82&currStreakNum=152239&sideNums=152239&currStreakLabel=C39E82&sideLabels=213248&dates=6B7280&border_radius=8&disable_animations=true">
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=mehrdad-shoeibi&hide_border=false&background=0A1210&border=26302C&stroke=26302C&ring=6FE4DF&fire=6FE4DF&currStreakNum=ECE6D8&sideNums=ECE6D8&currStreakLabel=6FE4DF&sideLabels=B9BDB3&dates=8A918A&border_radius=3&disable_animations=true">
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=mehrdad-shoeibi&hide_border=false&background=F8F5EC&border=D8D1C0&stroke=D8D1C0&ring=17706C&fire=17706C&currStreakNum=0A1210&sideNums=0A1210&currStreakLabel=17706C&sideLabels=39443E&dates=69736C&border_radius=3&disable_animations=true">
 </picture>
 
 </div>
@@ -177,5 +146,5 @@ Elias Hossain, **Mehrdad Shoeibi**, Ivan Garibay, Niloofar Yousefi · *Frontiers
 <br>
 
 <div align="center">
-  <sub>Let's have a chat about reliable machine learning for biology and healthcare: <a href="mailto:Mehrdad.Shoeibi@gmail.com">Mehrdad.Shoeibi@gmail.com</a> · <a href="https://mehrdadshoeibi.me">mehrdadshoeibi.me</a></sub>
+  <sub>Let's have a chat about reliable machine learning for biology and healthcare: <a href="mailto:Mehrdad.Shoeibi@UCF.edu">Mehrdad.Shoeibi@UCF.edu</a> · <a href="https://mehrdadshoeibi.me">mehrdadshoeibi.me</a></sub>
 </div>
